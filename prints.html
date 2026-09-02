@@ -37,6 +37,7 @@
 <script>
 
     stxt.innerHTML = `<b> ชื่อผู้ส่ง </b> :` + localStorage.getItem('nsen')+`<br>` +
+                     `<b>ที่อยู่ :</b>`+localStorage.getItem('homemus') + `<br>` +
                      `<b>ตำบล :</b>`+localStorage.getItem('district') + `  ` +
                      `<b>อำเภอ / เขต</b> :` +' '+ localStorage.getItem('amphoe') +   `<br>` + 
                      `<b>จังหวัด :</b>` +' '+ localStorage.getItem('province') + `  `+
@@ -44,6 +45,7 @@
                      `<b>โทร : </b>` + localStorage.getItem('senphone')
 
     ftxt.innerHTML = `<b> ชื่อผู้รับ </b> :` + localStorage.getItem('recna')+`<br>` +
+                     `<b> ที่อยู่ :</b>`+localStorage.getItem('homemur') + `<br>` +
                      `<b>ตำบล :</b>`+localStorage.getItem('district2') + `  ` +
                      `<b>อำเภอ / เขต</b> :` + localStorage.getItem('amphoe2') +   `<br>` + 
                      `<b>จังหวัด :</b>` + localStorage.getItem('province2') + `  `+
