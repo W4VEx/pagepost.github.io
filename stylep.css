@@ -92,7 +92,7 @@ h1{
         height: 800px;
         border: 2px solid #000;
         position: absolute;
-        top: calc(40% + 70px);
+        top: calc(40% + 60px);
         left: 50%;
         transform: translate(-50%, -50%);
     }
@@ -125,30 +125,21 @@ h1{
         /* -webkit-text-stroke: 1px #000; */
    
     }
-    /* .stxt{
-        display: flex;
-        justify-content: flex-start;
-        align-items: center;
-        width: 100%;
-        font-size: 15px;
-        height: 100px;
-        font-family: sans-serif;
+    .stxt, .ftxt{
+     
         position: absolute;
-   
-        left: 75px;
-        background-color: aquamarine;
-        
+        top: 70px;
 
-    } */
+    }
 
 
-    .hform{
+    .hform, .cto{
         display: flex;
         flex-direction: column;
-        justify-content: center;   
-        align-items: start;
+        justify-content: flex-start;   
+        align-items: center;
         width: 550px;
-        height: 200px;
+        height: 250px;
         font-size: 20px;
         padding: 80px;
         border: 2px solid #bbb;
@@ -156,26 +147,14 @@ h1{
         border-right: none; */
         border-radius: 15px;
         position: absolute;
-        top:88px;
+        top:100px;
         left: auto;
     } 
     
     .cto{
-        display: flex;
-        flex-direction: column;
-        justify-content: center;   
-        align-items: center;
-        width: 550px;
-        height: 220px;
-        font-size: 20px;
-        padding: 80px;
-        border: 2px solid #bbb;
-        border-radius: 15px;
-         /* border-left: none;
-        border-right: none; */
-        position: absolute;
-        top:430px;
-        right:0;
+
+        top:490px;
+        left: 300px;
     }
     .fcto{
         display: flex;
@@ -186,7 +165,6 @@ h1{
         font-size: 20px;
         font-weight: bold;
         padding: 80px;
-        /* border: 2px solid #000; */
         position: absolute;
         top: -60px;
         left: -200px;
@@ -206,14 +184,14 @@ h1{
         justify-content: center;
         align-items: center;
         position: absolute;
-        top: 85%;
+        bottom: 60px ;
     }
     hr{
         display: flex;
         width: 100%;
         border-color: #000;
         position: absolute;
-        top: 620px;
+        top: 640px;
     }
 
     
