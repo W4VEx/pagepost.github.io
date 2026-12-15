@@ -17,8 +17,8 @@ btnsub.addEventListener('click', ()=>{
 //ผู้ส่ง
 showname.innerHTML =  `<B> ชื่อผู้ส่ง </b> : ` +  $("#nsen").val();
 shwad.innerHTML =  `<b> ที่อยู่ผู้ส่ง </b> : ` + $("#homemus").val()+
-                        ` <b> ตำบล </b>: ` + $('#district').val() +
-                        ` \u00A0 <b> อำเภอ </b> : ` + $('#amphoe').val() + 
+                        ` <b> ตำบล /แขวง </b>: ` + $('#district').val() +
+                        ` \u00A0 <b> อำเภอ /เขต</b> : ` + $('#amphoe').val() + 
                         ` \u00A0<b> จังหวัด </b> : ` + $('#province').val() + 
                         `\u00A0<b> รหัสไปรณีย์ </b> : ` + $('#zipcode').val();
 shphone.innerHTML =  `<b> เบอร์โทรผู้ส่ง </b> : ` +  $("#senphone").val();
@@ -26,8 +26,8 @@ shphone.innerHTML =  `<b> เบอร์โทรผู้ส่ง </b> : ` + 
 //ผู้รับ
 shnr.innerHTML =  `<B> ชื่อผู้รับ </b> : ` +  $("#recna").val();
 shadrev.innerHTML =  `<b> ที่อยู่ผู้รับ </b> : ` + $("#homemur").val()+
-                        ` <b> ตำบล </b>: ` + $('#district2').val() +
-                        ` \u00A0 <b> อำเภอ </b> : ` + $('#amphoe2').val() + 
+                        ` <b> ตำบล /แขวง</b>: ` + $('#district2').val() +
+                        ` \u00A0 <b> อำเภอ /เขต</b> : ` + $('#amphoe2').val() + 
                         ` \u00A0<b> จังหวัด </b> : ` + $('#province2').val() + 
                         `\u00A0<b> รหัสไปรณีย์ </b> : ` + $('#zipcode2').val();
 shph.innerHTML =  `<b> เบอร์โทรผู้รับ </b> : ` +  $("#revphone").val();
